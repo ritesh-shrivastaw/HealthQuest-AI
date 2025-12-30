@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🩺 Medical Recommendation System
 
 A modern, user-friendly web application that helps users analyze symptoms and receive preliminary medical recommendations through an intuitive interface. The system combines health-tech, gamification, and accessibility features to encourage regular health monitoring and engagement.
@@ -112,3 +113,6 @@ This project is open-source and available under the MIT License.
 
 Ritesh Kumar Srivastav
 📌 Aspiring Full Stack & Health-Tech Developer
+=======
+# HealthQuest-AI
+>>>>>>> 1f996608c4e82f8b3cf5449b0a7ea02859419774
